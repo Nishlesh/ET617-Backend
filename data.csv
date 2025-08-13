@@ -1,0 +1,130 @@
+2025-08-13T06:36:41.260Z, course_card, button_click, User clicked Start Learning for course: Modern Entrepreneurship Fundamentals, http://localhost:8080/, 152.58.1.146, john.doe@example.com
+2025-08-13T06:36:41.271Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.1.146, john.doe@example.com
+2025-08-13T06:36:41.271Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.1.146, john.doe@example.com
+2025-08-13T06:36:41.272Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.1.146, john.doe@example.com
+2025-08-13T06:36:41.272Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.1.146, john.doe@example.com
+2025-08-13T06:36:41.272Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.1.146, john.doe@example.com
+2025-08-13T06:36:41.272Z, course, course_viewed, User viewed course: Modern Entrepreneurship Fundamentals, http://localhost:8080/course/entrepreneurship, 152.58.1.146, john.doe@example.com
+2025-08-13T06:36:42.597Z, lecture_card, button_click, User clicked View Lecture for: Funding and Investment Strategies, http://localhost:8080/course/entrepreneurship, 152.58.1.146, john.doe@example.com
+2025-08-13T06:36:42.605Z, page_view, page_loaded, User viewed e4 page, http://localhost:8080/course/entrepreneurship/lecture/e4, 152.58.1.146, john.doe@example.com
+2025-08-13T06:36:42.605Z, lecture, lecture_viewed, User viewed lecture: Funding and Investment Strategies in course: Modern Entrepreneurship Fundamentals, http://localhost:8080/course/entrepreneurship/lecture/e4, 152.58.1.146, john.doe@example.com
+2025-08-13T06:39:24.650Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.1.146, john.doe@example.com
+2025-08-13T06:39:24.650Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.1.146, john.doe@example.com
+2025-08-13T06:39:24.650Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.1.146, john.doe@example.com
+2025-08-13T06:39:24.651Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.1.146, john.doe@example.com
+2025-08-13T06:39:24.651Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.1.146, john.doe@example.com
+2025-08-13T06:39:24.651Z, course, course_viewed, User viewed course: Modern Entrepreneurship Fundamentals, http://localhost:8080/course/entrepreneurship, 152.58.1.146, john.doe@example.com
+2025-08-13T08:03:40.617Z, course_card, button_click, User clicked Start Learning for course: Modern Entrepreneurship Fundamentals, http://localhost:8080/, 152.58.3.148, john.doe@example.com
+2025-08-13T08:03:40.631Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.3.148, john.doe@example.com
+2025-08-13T08:03:40.631Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.3.148, john.doe@example.com
+2025-08-13T08:03:40.631Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.3.148, john.doe@example.com
+2025-08-13T08:03:40.631Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.3.148, john.doe@example.com
+2025-08-13T08:03:40.631Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.3.148, john.doe@example.com
+2025-08-13T08:03:40.632Z, course, course_viewed, User viewed course: Modern Entrepreneurship Fundamentals, http://localhost:8080/course/entrepreneurship, 152.58.3.148, john.doe@example.com
+2025-08-13T08:03:42.913Z, lecture_card, button_click, User clicked View Lecture for: The Entrepreneurial Mindset, http://localhost:8080/course/entrepreneurship, 152.58.3.148, john.doe@example.com
+2025-08-13T08:03:42.925Z, page_view, page_loaded, User viewed e1 page, http://localhost:8080/course/entrepreneurship/lecture/e1, 152.58.3.148, john.doe@example.com
+2025-08-13T08:03:42.925Z, lecture, lecture_viewed, User viewed lecture: The Entrepreneurial Mindset in course: Modern Entrepreneurship Fundamentals, http://localhost:8080/course/entrepreneurship/lecture/e1, 152.58.3.148, john.doe@example.com
+2025-08-13T08:03:53.409Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.3.148, john.doe@example.com
+2025-08-13T08:03:53.409Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.3.148, john.doe@example.com
+2025-08-13T08:03:53.409Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.3.148, john.doe@example.com
+2025-08-13T08:03:53.409Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.3.148, john.doe@example.com
+2025-08-13T08:03:53.409Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 152.58.3.148, john.doe@example.com
+2025-08-13T08:03:53.410Z, course, course_viewed, User viewed course: Modern Entrepreneurship Fundamentals, http://localhost:8080/course/entrepreneurship, 152.58.3.148, john.doe@example.com
+2025-08-13T08:04:00.377Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.3.148, john.doe@example.com
+2025-08-13T08:04:00.377Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.3.148, john.doe@example.com
+2025-08-13T08:04:00.378Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.3.148, john.doe@example.com
+2025-08-13T08:04:00.378Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.3.148, john.doe@example.com
+2025-08-13T08:04:00.378Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.3.148, john.doe@example.com
+2025-08-13T08:04:00.378Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.3.148, john.doe@example.com
+2025-08-13T08:04:02.952Z, course_card, button_click, User clicked Start Learning for course: Digital Marketing Mastery, http://localhost:8080/, 152.58.3.148, john.doe@example.com
+2025-08-13T08:04:02.957Z, page_view, page_loaded, User viewed digital-marketing page, http://localhost:8080/course/digital-marketing, 152.58.3.148, john.doe@example.com
+2025-08-13T08:04:02.957Z, page_view, page_loaded, User viewed digital-marketing page, http://localhost:8080/course/digital-marketing, 152.58.3.148, john.doe@example.com
+2025-08-13T08:04:02.957Z, course, course_viewed, User viewed course: Digital Marketing Mastery, http://localhost:8080/course/digital-marketing, 152.58.3.148, john.doe@example.com
+2025-08-13T08:04:32.719Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.3.148, john.doe@example.com
+2025-08-13T08:04:32.719Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.3.148, john.doe@example.com
+2025-08-13T08:04:32.719Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.3.148, john.doe@example.com
+2025-08-13T08:04:32.719Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.3.148, john.doe@example.com
+2025-08-13T08:04:32.719Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.3.148, john.doe@example.com
+2025-08-13T08:04:32.720Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.3.148, john.doe@example.com
+2025-08-13T08:12:59.336Z, course, course_viewed, User viewed course: Strategic Product Management, http://localhost:8080/course/product-management, 152.58.1.26, jane.smith@example.com
+2025-08-13T08:12:59.336Z, page_view, page_loaded, User viewed product-management page, http://localhost:8080/course/product-management, 152.58.1.26, jane.smith@example.com
+2025-08-13T08:12:59.335Z, page_view, page_loaded, User viewed product-management page, http://localhost:8080/course/product-management, 152.58.1.26, jane.smith@example.com
+2025-08-13T08:12:59.326Z, course_card, button_click, User clicked Start Learning for course: Strategic Product Management, http://localhost:8080/, 152.58.1.26, jane.smith@example.com
+2025-08-13T08:15:06.297Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.1.26, jane.smith@example.com
+2025-08-13T08:15:06.297Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.1.26, jane.smith@example.com
+2025-08-13T08:15:06.297Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.1.26, jane.smith@example.com
+2025-08-13T08:15:06.297Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.1.26, jane.smith@example.com
+2025-08-13T08:15:06.297Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.1.26, jane.smith@example.com
+2025-08-13T08:15:06.297Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 152.58.1.26, jane.smith@example.com
+2025-08-13T09:36:07.229Z, course, course_viewed, User viewed course: Strategic Product Management, http://localhost:8080/course/product-management, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:07.229Z, page_view, page_loaded, User viewed product-management page, http://localhost:8080/course/product-management, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:07.229Z, page_view, page_loaded, User viewed product-management page, http://localhost:8080/course/product-management, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:07.211Z, course_card, button_click, User clicked Start Learning for course: Strategic Product Management, http://localhost:8080/, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:10.010Z, lecture_card, button_click, User clicked View Lecture for: Product Strategy and Vision, http://localhost:8080/course/product-management, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:10.023Z, page_view, page_loaded, User viewed p1 page, http://localhost:8080/course/product-management/lecture/p1, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:10.024Z, lecture, lecture_viewed, User viewed lecture: Product Strategy and Vision in course: Strategic Product Management, http://localhost:8080/course/product-management/lecture/p1, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:13.148Z, course, course_viewed, User viewed course: Strategic Product Management, http://localhost:8080/course/product-management, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:13.148Z, page_view, page_loaded, User viewed product-management page, http://localhost:8080/course/product-management, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:13.148Z, page_view, page_loaded, User viewed product-management page, http://localhost:8080/course/product-management, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:15.707Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:15.706Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:15.707Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:15.706Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:15.707Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:15.707Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:19.028Z, course_card, button_click, User clicked Start Learning for course: Modern Entrepreneurship Fundamentals, http://localhost:8080/, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:19.039Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:19.039Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:19.040Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:19.040Z, course, course_viewed, User viewed course: Modern Entrepreneurship Fundamentals, http://localhost:8080/course/entrepreneurship, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:19.040Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:19.040Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:20.910Z, lecture_card, button_click, User clicked View Lecture for: The Entrepreneurial Mindset, http://localhost:8080/course/entrepreneurship, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:20.921Z, lecture, lecture_viewed, User viewed lecture: The Entrepreneurial Mindset in course: Modern Entrepreneurship Fundamentals, http://localhost:8080/course/entrepreneurship/lecture/e1, 103.21.125.86, john.doe@example.com
+2025-08-13T09:36:20.921Z, page_view, page_loaded, User viewed e1 page, http://localhost:8080/course/entrepreneurship/lecture/e1, 103.21.125.86, john.doe@example.com
+2025-08-13T09:38:57.860Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 103.21.125.86, john.doe@example.com
+2025-08-13T09:38:57.860Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 103.21.125.86, john.doe@example.com
+2025-08-13T09:38:57.860Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 103.21.125.86, john.doe@example.com
+2025-08-13T09:38:57.860Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 103.21.125.86, john.doe@example.com
+2025-08-13T09:38:57.860Z, course, course_viewed, User viewed course: Modern Entrepreneurship Fundamentals, http://localhost:8080/course/entrepreneurship, 103.21.125.86, john.doe@example.com
+2025-08-13T09:38:57.860Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 103.21.125.86, john.doe@example.com
+2025-08-13T09:39:00.818Z, page_view, page_loaded, User viewed e1 page, http://localhost:8080/course/entrepreneurship/lecture/e1, 103.21.125.86, john.doe@example.com
+2025-08-13T09:39:00.808Z, lecture_card, button_click, User clicked View Lecture for: The Entrepreneurial Mindset, http://localhost:8080/course/entrepreneurship, 103.21.125.86, john.doe@example.com
+2025-08-13T09:39:00.819Z, lecture, lecture_viewed, User viewed lecture: The Entrepreneurial Mindset in course: Modern Entrepreneurship Fundamentals, http://localhost:8080/course/entrepreneurship/lecture/e1, 103.21.125.86, john.doe@example.com
+2025-08-13T09:58:36.528Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:36.528Z, course, course_viewed, User viewed course: Modern Entrepreneurship Fundamentals, http://localhost:8080/course/entrepreneurship, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:36.528Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:36.528Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:36.528Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:36.528Z, page_view, page_loaded, User viewed entrepreneurship page, http://localhost:8080/course/entrepreneurship, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:37.669Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:37.669Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:37.669Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:37.669Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:37.669Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:37.669Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:41.902Z, course, course_viewed, User viewed course: Strategic Product Management, http://localhost:8080/course/product-management, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:41.902Z, page_view, page_loaded, User viewed product-management page, http://localhost:8080/course/product-management, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:41.902Z, page_view, page_loaded, User viewed product-management page, http://localhost:8080/course/product-management, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:43.773Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:43.772Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:43.773Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:43.773Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:43.773Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:43.773Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:51.069Z, course_card, button_click, User clicked Start Learning for course: Personal Finance & Wealth Building, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:51.080Z, course, course_viewed, User viewed course: Personal Finance & Wealth Building, http://localhost:8080/course/personal-finance, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:51.080Z, page_view, page_loaded, User viewed personal-finance page, http://localhost:8080/course/personal-finance, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:51.079Z, page_view, page_loaded, User viewed personal-finance page, http://localhost:8080/course/personal-finance, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:53.693Z, lecture, lecture_viewed, User viewed lecture: Financial Planning Fundamentals in course: Personal Finance & Wealth Building, http://localhost:8080/course/personal-finance/lecture/f1, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:53.682Z, lecture_card, button_click, User clicked View Lecture for: Financial Planning Fundamentals, http://localhost:8080/course/personal-finance, 49.32.193.140, john.doe@example.com
+2025-08-13T09:58:53.692Z, page_view, page_loaded, User viewed f1 page, http://localhost:8080/course/personal-finance/lecture/f1, 49.32.193.140, john.doe@example.com
+2025-08-13T09:59:05.953Z, course, course_viewed, User viewed course: Personal Finance & Wealth Building, http://localhost:8080/course/personal-finance, 49.32.193.140, john.doe@example.com
+2025-08-13T09:59:05.953Z, page_view, page_loaded, User viewed personal-finance page, http://localhost:8080/course/personal-finance, 49.32.193.140, john.doe@example.com
+2025-08-13T09:59:05.953Z, page_view, page_loaded, User viewed personal-finance page, http://localhost:8080/course/personal-finance, 49.32.193.140, john.doe@example.com
+2025-08-13T09:59:06.644Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:59:06.644Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:59:06.644Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:59:06.644Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:59:06.644Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
+2025-08-13T09:59:06.644Z, page_view, page_loaded, User viewed Home page, http://localhost:8080/, 49.32.193.140, john.doe@example.com
